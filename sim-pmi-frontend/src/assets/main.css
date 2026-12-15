@@ -1,0 +1,387 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #263445;
+  background: #f7f9fc;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* NAVBAR */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #ffffff;
+  border-bottom: 1px solid #eae7e0;
+  padding: 12px 0;
+  box-shadow: 0 2px 12px rgba(23, 43, 77, 0.04);
+}
+
+.navbar-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+/* BRAND */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  flex-shrink: 0;
+}
+
+.brand-logo {
+  width: 66px;
+  height: 66px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+}
+
+
+.brand-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.brand-text h2 {
+  font-size: 17px;
+  font-weight: 700;
+  color: #142d4e;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+
+.brand-text p {
+  font-size: 12px;
+  color: #8b7653;
+  margin: 4px 0 0;
+}
+
+/* NAVIGATION MENU */
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.nav-menu a {
+  position: relative;
+  text-decoration: none;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 10px 12px;
+  transition: color 0.2s ease;
+}
+
+/* GARIS HOVER */
+.nav-menu a::after {
+  content: '';
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 3px;
+  height: 2px;
+  background: #d8b45a;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.25s ease;
+}
+
+.nav-menu a:hover {
+  color: #142d4e;
+}
+
+.nav-menu a:hover::after {
+  transform: scaleX(1);
+}
+
+/* MENU AKTIF */
+.nav-menu a.router-link-active {
+  color: #142d4e;
+  font-weight: 700;
+}
+
+.nav-menu a.router-link-active::after {
+  transform: scaleX(1);
+}
+
+/* Hero */
+.hero {
+  background: #124b3d;
+  color: white;
+  padding: 85px 0;
+}
+
+.hero-label {
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: #b8dfd0;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  line-height: 1.25;
+  margin-bottom: 20px;
+}
+
+.hero-description {
+  color: #d5e8e1;
+  line-height: 1.7;
+  max-width: 550px;
+}
+
+/* Statistics */
+.statistics {
+  padding-top: 65px;
+  padding-bottom: 70px;
+}
+
+.section-heading {
+  margin-bottom: 30px;
+}
+
+/* .section-heading p {
+  color: #14765b;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+} */
+
+.section-heading h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.section-heading span {
+  color: #718096;
+  font-size: 14px;
+}
+
+.statistic-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.stat-card {
+  background: white;
+  border: 1px solid #e8edf2;
+  border-radius: 10px;
+  padding: 28px;
+}
+
+.stat-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* .placement {
+  background: #e1f3eb;
+  color: #14765b;
+} */
+
+.return {
+  background: #e5edff;
+  color: #3865b5;
+}
+
+.complaint {
+  background: #fff0df;
+  color: #c47a25;
+}
+
+.stat-card p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.stat-card h3 {
+  font-size: 32px;
+  margin: 12px 0 5px;
+}
+
+.stat-card span {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar-content {
+    flex-wrap: wrap;
+  }
+
+  .nav-menu {
+    order: 3;
+    width: 100%;
+    overflow-x: auto;
+    padding-top: 12px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .statistic-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* HIGHLIGHT MENU SMK GO GLOBAL */
+.nav-menu a:last-child {
+  padding: 10px 14px;
+  margin-left: 5px;
+  border: 1px solid #E8D7AC;
+  border-radius: 7px;
+  background: #F8F3E7;
+  color: #142D4E;
+  font-weight: 700;
+  transition: all 0.25s ease;
+}
+
+/* HOVER SMK GO GLOBAL */
+.nav-menu a:last-child:hover {
+  background: #142D4E;
+  border-color: #142D4E;
+  color: #FFFFFF;
+  box-shadow: 0 3px 9px rgba(20, 45, 78, 0.12);
+}
+
+/* MENU SMK GO GLOBAL AKTIF */
+.nav-menu a:last-child.router-link-active {
+  background: #142D4E;
+  border-color: #142D4E;
+  color: #FFFFFF;
+  font-weight: 700;
+  box-shadow: 0 3px 9px rgba(20, 45, 78, 0.12);
+}
+
+/* Hilangkan garis bawah khusus menu SMK */
+.nav-menu a:last-child::after {
+  display: none;
+}
+
+/* DROPDOWN PELATIHAN */
+.nav-dropdown {
+  position: relative;
+}
+
+.nav-dropdown-toggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 12px;
+  border: none;
+  background: transparent;
+  color: #475569;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.dropdown-arrow {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  transition: transform 0.25s ease;
+}
+
+.nav-dropdown:hover .dropdown-arrow,
+.nav-dropdown:focus-within .dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+.nav-dropdown:hover .nav-dropdown-toggle,
+.nav-dropdown:focus-within .nav-dropdown-toggle {
+  color: #142d4e;
+}
+
+
+.nav-dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 220px;
+  padding: 8px;
+  background: #FFFFFF;
+  border: 1px solid #EAE7E0;
+  border-radius: 9px;
+  box-shadow: 0 8px 24px rgba(23, 43, 77, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition: all 0.25s ease;
+  z-index: 1001;
+}
+
+.nav-dropdown:hover .nav-dropdown-menu,
+.nav-dropdown:focus-within .nav-dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* SUBMENU DEFAULT */
+.nav-menu .nav-dropdown .nav-dropdown-menu > a,
+.nav-menu .nav-dropdown .nav-dropdown-menu > a.router-link-active {
+  display: block;
+  padding: 11px 12px;
+  color: #475569 !important;
+  background: transparent !important;
+  border: 1px solid transparent !important;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500 !important;
+  text-decoration: none;
+  box-shadow: none !important;
+  outline: none !important;
+  transition: all 0.2s ease;
+}
+
+/* HOVER SUBMENU */
+.nav-menu .nav-dropdown .nav-dropdown-menu > a:hover,
+.nav-menu .nav-dropdown .nav-dropdown-menu > a.router-link-active:hover {
+  color: #142D4E !important;
+  background: #F8F3E7 !important;
+  border-color: #E8D7AC !important;
+  font-weight: 500 !important;
+}
+
+/* HILANGKAN GARIS AKTIF */
+.nav-menu .nav-dropdown .nav-dropdown-menu > a::after {
+  display: none !important;
+}
+
+/* HILANGKAN STYLE FOKUS */
+.nav-menu .nav-dropdown .nav-dropdown-menu > a:focus {
+  outline: none !important;
+  box-shadow: none !important;
+}

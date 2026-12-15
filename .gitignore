@@ -1,0 +1,35 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.log
+
+# Django
+staticfiles/
+
+# Environment dan rahasia
+.env
+.env.*
+!.env.example
+
+# Media dan dokumen internal
+media/
+private_media/
+
+# Node.js / Vue
+node_modules/
+dist/
+
+# Editor
+.vscode/
+.idea/
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# File sementara
+*.tmp
+*.bak
